@@ -165,6 +165,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [I2RT](https://i2rt.com) · [Github](https://github.com/i2rt-robotics/i2rt)
 - [Kawada Robotics](https://www.kawadarobot.co.jp/en)・[NEXTAGE](https://nextage.kawadarobot.co.jp) · [Github](https://github.com/tork-a/rtmros_nextage)
 - [MABEL](https://robotmabel.github.io) · [Github](https://github.com/robotmabel)
+- [OpenArm](https://openarm.dev) · [Github](https://github.com/enactic/OpenArm)
 - [PAL Robotics, TIAGo Pro](https://pal-robotics.com/robot/tiago-pro) · [Github](https://github.com/pal-robotics/tiago_pro_robot) · [TIAGo++-MJCF](https://github.com/google-deepmind/mujoco_menagerie/tree/main/pal_tiago_dual)
 - [Pollen Robotics, Reachy 2](https://docs.pollen-robotics.com) · [Github](https://github.com/pollen-robotics) · [MJCF](https://github.com/pollen-robotics/reachy2_mujoco_assets) · [Dora](https://dora-rs.ai)
 - [PR2](https://wiki.ros.org/Robots/PR2) · [MJCF](https://github.com/vikashplus/PR2) · [Robosuite-PR2](https://github.com/ARISE-Initiative/robosuite/tree/robocasa_v0.1/robosuite/models/assets/robots/pr2)
@@ -174,9 +175,11 @@ This curation covers a wide range of robotic manipulation tasks.
 - [Tokyo Robotics, Torobo](https://robotics.tokyo) · [MJCF](https://github.com/google-deepmind/mujoco_menagerie/issues/113)
 - [TRI, Punyo](https://punyo.tech)
 - [Trossen Robotics, ALOHA](https://www.trossenrobotics.com/aloha-kits) · [Github](https://github.com/tonyzhaozh/aloha) · [MJCF](https://github.com/google-deepmind/mujoco_menagerie/tree/main/aloha) · [Trossen-MuJoCo](https://github.com/TrossenRobotics/trossen_arm_mujoco)
+  - [AlohaMini]((https://github.com/liyiteng/alohamini)
 - [TUM, GARMI](https://geriatronics.mirmi.tum.de/en/garmi) · [Github](https://github.com/tum-robotics) · [URDF/MJCF](https://github.com/tenfoldpaper/multipanda_ros2/tree/humble/garmi_packages/garmi_description)
 - [Weave Robotics, Isaac](https://www.weaverobotics.com)
 - [WIRobotics, ALLEX](https://wi-robotics.vercel.app/allex)
+- [XLeRobot](https://xlerobot.readthedocs.io) · [Github](https://github.com/Vector-Wangel/XLeRobot)
 - [YOR](https://www.yourownrobot.ai) · [Github](https://github.com/YOR-robot)
 
 </details>
