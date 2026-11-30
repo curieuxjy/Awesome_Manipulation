@@ -13,10 +13,12 @@ This curation covers a wide range of robotic manipulation tasks.
 
 ## Books/Tutorials
 
+> Please also refer to [Video-Tutorials](#video_tutorials)
+
 - [A Math Cookbook for Robot Manipulation, Prof. Sylvain Calinon](https://calinon.ch/paper1004.htm) · [Website](https://rcfs.ch) · [Github](https://github.com/idiap/rcfs)
 - [A Mathematical Introduction to Robotic Manipulation, Richard Murray](https://dl.acm.org/doi/10.5555/561828) · [Github](https://github.com/rpiRobotics/rpi_general_robotics_toolbox_py)
 - [Intro to Robotics, Prof. Dylan Losey](https://youtube.com/playlist?list=PLMJv1WlrtFwBlDTfKtZS61VmttoL6KO-J)
-- [Introduction to Robotics, Prof. Oussama Khatib, Stanford](https://see.stanford.edu/course/cs223a)
+- [Introduction to Robotics, Prof. Oussama Khatib, Stanford](https://see.stanford.edu/course/cs223a) · [Videos](https://www.youtube.com/playlist?list=PL65CC0384A1798ADF)
 - [Introduction to Robotics: Mechanics and Control, John J. Craig](https://elibrary.pearson.de/book/99.150005/9781292164953)
 - [Modern Robotics, Prof. Kevin M. Lynch & Prof. Frank C. Park](https://modernrobotics.northwestern.edu/nu-gm-book-resource) · [Textbook](https://hades.mech.northwestern.edu/images/7/7f/MR.pdf) · [Github](https://github.com/NxRLab/ModernRobotics)
 - [Robot Dynamics Lecture Notes, Robotic Systems Lab, ETH](https://ethz.ch/content/dam/ethz/special-interest/mavt/robotics-n-intelligent-systems/rsl-dam/documents/RobotDynamics2017/RD_HS2017script.pdf)
@@ -2397,12 +2399,13 @@ This curation covers a wide range of robotic manipulation tasks.
 <summary><b>Videos</b></summary>
 
 <b>Courses/Tutorials</b>
+<a id="video_tutorials"/>
 - [Advanced Robotics, Fall 2019, Prof. Pieter Abbeel, UC Berkeley](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19)
 - [Control Bootcamp, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m)
-- [Introduction to Robotics, Prof. Oussama Khatib, Stanford](https://www.youtube.com/playlist?list=PL65CC0384A1798ADF)
 - [MATLAB Tech Talks](https://www.mathworks.com/videos/tech-talks.html)
 - [Robot Learning: From Fundamentals to Foundation Models, Oier Mees, ETH](https://cvg.ethz.ch/lectures/Robot-Learning) - [Video](https://www.youtube.com/watch?v=qvTP6T5oq1w) - [Github](https://github.com/mees-robot-learning-course/ethz-course-2026)
 - [Robotic Manipulation, Fall 2023, Prof. Russ Tedrake, MIT](https://www.youtube.com/watch?v=v04rn86Dehg&list=PLkx8KyIQkMfWr191lqbN8WfV08j-ui8WX) - [Final Projects](https://www.youtube.com/playlist?list=PLkx8KyIQkMfXgWkN-4ary4u4E2-vMOIz9) - [Further](https://www.youtube.com/@underactuated5171/playlists) - [Website](https://manipulation.csail.mit.edu)
+- [Robot-ish](https://www.youtube.com/@Robot-ish)
 - [Robotics, Engineering Educator Academy](https://www.youtube.com/playlist?list=PLjoIYgWzjQHK8G2O56jsu56dmjWiipguv)
 
 <b>Seminars/Talks</b>
@@ -2422,7 +2425,6 @@ This curation covers a wide range of robotic manipulation tasks.
 - [ICRA RMDO Workshops: Representations and Manipulating Deformable Objects](https://www.youtube.com/@ICRARMDOWorkshop/playlists)
 
 <b>Dexterous Manipulation</b>
-
 - [CoRL2024 Workshop: Learning Robot Fine and Dexterous Manipulation: Perception and Control](https://dex-manipulation.github.io/corl2024) - [Videos](https://www.youtube.com/watch?v=rtHeKZJEzSg) - [OpenReview](https://openreview.net/group?id=robot-learning.org/CoRL/2024/Workshop/LFDM)
 - [ICRA 2025 Workshop: Handy Moves: Dexterity in Multi-Fingered Hands](https://sites.google.com/view/dexterity-workshop-icra2025) - [Videos](https://www.youtube.com/watch?v=cUKNbwqElCw) - [OpenReview](https://openreview.net/group?id=IEEE.org/ICRA/2025/Workshop/Dexterity)
 - [ICRA2026 Workshop: Dexterity with Multifingered Hands:Hardware, Sensing, and Skills](https://dex-manipulation.github.io/icra2026) - [Videos](https://www.youtube.com/watch?v=QarhPrpgHRY) - [OpenReview](https://openreview.net/group?id=IEEE.org/ICRA/2026/Workshop/Dex)
