@@ -83,10 +83,10 @@ This curation covers a wide range of robotic manipulation tasks.
 
 # Hardware Platforms 🦾
 
-> **See also:** [LeRobotDepot](https://github.com/maximilienroberti/lerobotdepot) · [Robot descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions) · [Gepetto-Example Robot Data](https://github.com/Gepetto/example-robot-data)
+> **See also:** [embodied.guide](https://embodied.guide/) · [LeRobotDepot](https://github.com/maximilienroberti/lerobotdepot) · [Robot descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions) · [Gepetto-Example Robot Data](https://github.com/Gepetto/example-robot-data)
 <details><summary><b>End-Effectors</b></summary>
 
-> **See also:** [Humanoid Hands Guide](https://humanoid.guide/hands) · [DexURDF](https://github.com/dexsuite/dex-urdf)
+> **See also:** [embodied.guide (Robot Hands)](https://embodied.guide/robot-hands/) · [Humanoid Hands Guide](https://humanoid.guide/hands) · [DexURDF](https://github.com/dexsuite/dex-urdf)
 - [Agile Robots, Agile Hand](https://www.agile-robots.com/en/solutions/agile-hand)
 - [Allonic, MK2](https://allonic.co)
 - [BeingBeyond, D1 Arm+Hand](https://www.youtube.com/watch?v=XRCcJAU84yA)
