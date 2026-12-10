@@ -867,10 +867,15 @@ This curation covers a wide range of robotic manipulation tasks.
 <details><summary><b>Optimal control</b></summary>
 
 - [![](https://img.shields.io/badge/acados-acados-black?style=flat-square&logo=github)](https://github.com/acados/acados) <img src="https://img.shields.io/github/stars/acados/acados?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/ICube--Robotics-acados_solver_ros2-black?style=flat-square&logo=github)](https://github.com/ICube-Robotics/acados_solver_ros2) <img src="https://img.shields.io/github/stars/ICube-Robotics/acados_solver_ros2?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/astomodynamics-CDDP--cpp-black?style=flat-square&logo=github)](https://github.com/astomodynamics/CDDP-cpp) <img src="https://img.shields.io/github/stars/astomodynamics/CDDP-cpp?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/google-trajax-black?style=flat-square&logo=github)](https://github.com/google/trajax) <img src="https://img.shields.io/github/stars/google/trajax?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/ICube--Robotics-acados_solver_ros2-black?style=flat-square&logo=github)](https://github.com/ICube-Robotics/acados_solver_ros2) <img src="https://img.shields.io/github/stars/ICube-Robotics/acados_solver_ros2?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/imgeorgiev-ddp-black?style=flat-square&logo=github)](https://github.com/imgeorgiev/ddp) <img src="https://img.shields.io/github/stars/imgeorgiev/ddp?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/leggedrobotics-ocs2-black?style=flat-square&logo=github)](https://github.com/leggedrobotics/ocs2) <img src="https://img.shields.io/github/stars/leggedrobotics/ocs2?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/loco--3d-crocoddyl-black?style=flat-square&logo=github)](https://github.com/loco-3d/crocoddyl) <img src="https://img.shields.io/github/stars/loco-3d/crocoddyl?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/meco--group-fatrop-black?style=flat-square&logo=github)](https://github.com/meco-group/fatrop) <img src="https://img.shields.io/github/stars/meco-group/fatrop?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Simple--Robotics-aligator-black?style=flat-square&logo=github)](https://github.com/Simple-Robotics/aligator) <img src="https://img.shields.io/github/stars/Simple-Robotics/aligator?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/vincekurtz-drake_ddp-black?style=flat-square&logo=github)](https://github.com/vincekurtz/drake_ddp) <img src="https://img.shields.io/github/stars/vincekurtz/drake_ddp?style=flat-square&color=yellow">
 </details>
 
 <details><summary><b>Optimizing-based MPC</b></summary>
