@@ -2458,7 +2458,9 @@ This curation covers a wide range of robotic manipulation tasks.
 <b>Courses/Tutorials</b>
 <a id="video_tutorials"/>
 - [Advanced Robotics, Fall 2019, Prof. Pieter Abbeel, UC Berkeley](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19)
-- [Control Bootcamp, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m)
+- [Engineering Math: Differential Equations and Dynamical Systems, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNTYaOnVI3QpH7jgULnAmvPA)
+  - [Control Bootcamp, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m)
+  - [Optimization: A Bootcamp for Machine Learning, Inverse Problems, and Control, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNS3UT10txhV70ZwIeIjkMQp)
 - [MATLAB Tech Talks](https://www.mathworks.com/videos/tech-talks.html)
 - [Robot Learning: From Fundamentals to Foundation Models, Oier Mees, ETH](https://cvg.ethz.ch/lectures/Robot-Learning) - [Video](https://www.youtube.com/watch?v=qvTP6T5oq1w) - [Github](https://github.com/mees-robot-learning-course/ethz-course-2026)
 - [Robotic Manipulation, Fall 2023, Prof. Russ Tedrake, MIT](https://www.youtube.com/watch?v=v04rn86Dehg&list=PLkx8KyIQkMfWr191lqbN8WfV08j-ui8WX) - [Final Projects](https://www.youtube.com/playlist?list=PLkx8KyIQkMfXgWkN-4ary4u4E2-vMOIz9) - [Further](https://www.youtube.com/@underactuated5171/playlists) - [Website](https://manipulation.csail.mit.edu)
