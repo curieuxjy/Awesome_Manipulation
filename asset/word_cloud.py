@@ -15,12 +15,32 @@ stopwords = set([
     "they're", "they've", "this", "those", "through", "to", "too", "under", "until", "up", "very", "via", "was", "we", "we'd", "we'll", "we're",
     "we've", "were", "what", "what's", "when", "when's", "where", "where's", "which", "while", "who", "who's", "whom", "why", "why's",
     "with", "would", "you", "you'd", "you'll", "you're", "you've", "your", "yours", "yourself", "yourselves", "using", 
+    # common words in the context of these papers, not informative for the word cloud
+    "manipulation", "learning", "robot", "robots", "robotic", "robotics", "dexterous", "dexterity",
+    # generic title words
+    "towards", "framework", "system", "systems", "approach", "method",
+    # leftovers after removing digits/symbols (e.g. "3D" -> "d", "1,000" -> "")
+    "d", ""
 ])
+
+# Merge variants of the same keyword into one label
+synonyms = {
+    "policies": "policy",
+    "models": "model",
+    "hands": "hand",
+    "grasping": "grasp", "grasps": "grasp",
+    "objects": "object",
+    "sensors": "sensor",
+    "videos": "video",
+    "demonstrations": "demonstration",
+    "simtoreal": "sim2real", "simreal": "sim2real",
+    "visionlanguageaction": "VLA", "vla": "VLA",
+    "reinforcement": "RL", "rl": "RL",
+}
 
 # 1. Get the paper list from the user
 # papers_input = input("Please provide the list of papers:\n")
 papers_input = """
-
 
 - [3D deformable surface reconstruction from visual and tactile input with geometric prior](https://shanluo.github.io/ViTacWorkshops/assets/accepted_paper/pdf/14.pdf)
 - [A Durable Vision-Based Tactile Fingertip for Robotic Manipulation](https://arxiv.org/abs/2608.24242)
@@ -51,7 +71,6 @@ papers_input = """
 - [cuArms: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation](https://arxiv.org/abs/2610.36250)
 - [D2PPO: Diffusion Policy Policy Optimization with Dispersive Loss](https://arxiv.org/abs/2508.02644)
 - [DeFM: Learning Foundation Representations from Depth for Robotics](https://arxiv.org/abs/2601.18923)
-- [Development of a High-Speed Event Vision-Based Roller Tactile Sensor for Large-Surface Inspection](https://arxiv.org/abs/2507.19914)
 - [DexEXO: A Wearability-First Dexterous Exoskeleton for Operator-Agnostic Demonstration and Learning](https://arxiv.org/abs/2603.17323)
 - [DexJoCo: A Benchmark and Toolkit for Task-Oriented Dexterous Manipulation on MuJoCo](https://arxiv.org/abs/2605.16257)
 - [DexNDM: Closing the Reality Gap for Dexterous In-Hand Rotation via Joint-Wise Neural Dynamics Model](https://arxiv.org/abs/2510.08556)
@@ -83,6 +102,7 @@ papers_input = """
 - [GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks](https://arxiv.org/abs/2607.05369)
 - [GelSLAM: A Real-time, High-Fidelity, and Robust 3D Tactile SLAM System](https://arxiv.org/abs/2508.15990)
 - [Gemini Robotics 2: Safety Evaluations](https://storage.googleapis.com/deepmind-media/gemini-robotics/Gemini-Robotics-2-Safety.pdf)
+- [Generative Predictive Control: Flow Matching Policies for Dynamic and Difficult-to-Demonstrate Tasks](https://arxiv.org/abs/2502.13406)
 - [GenHand: generalised human grasp kinematic retargeting](https://www.nature.com/articles/s44182-026-00076-1)
 - [Genie Sim 3.0: A High-Fidelity Comprehensive Simulation Platform for Humanoid Robot](https://arxiv.org/abs/2601.02078)
 - [GPT-6-Astra Understands Touch and Outperform Vision-Tactile-Language-Action Models](https://arxiv.org/abs/2610.28457)
@@ -102,6 +122,7 @@ papers_input = """
 - [KinDER: A Physical Reasoning Benchmark for Robot Learning and Planning](https://arxiv.org/abs/2604.25788)
 - [Koala Gripper: Co-designing Robotic Grippers and Data-Capture Devices for Dexterous Manipulation Learning](https://arxiv.org/abs/2608.20546)
 - [Learning Dexterous Grasping from Sparse Taxonomy Guidance](https://arxiv.org/abs/2604.04138)
+- [Learning Dexterous Manipulation Skills from Imperfect Simulations](https://arxiv.org/abs/2512.02011)
 - [Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration](https://arxiv.org/abs/2607.00033)
 - [Learning Heterogeneous Tactile Representations with Graph Neural Networks for Dexterous Manipulation](https://shanluo.github.io/ViTacWorkshops/assets/accepted_paper/pdf/5.pdf)
 - [Learning In-Hand Object Reaching to General 6D Poses](https://arxiv.org/abs/2609.13761)
@@ -120,7 +141,7 @@ papers_input = """
 - [Motus2: A Self-Evolving General World Model for Dexterous Manipulation](https://arxiv.org/abs/2608.30237)
 - [Nerves of Plastic: A Transparent Approach To Distributed Tactile Sensing for Safer Robots](https://shanluo.github.io/ViTacWorkshops/assets/accepted_paper/pdf/9.pdf)
 - [NestDex: Nested Policy Learning with Copilot Assisted Teleoperation for Dexterous Manipulation](https://arxiv.org/abs/2608.13362)
-- [NeuralTouch: Leveraging Implicit Neural Descriptor for Precise Sim-to-Real Tactile Robot Control](https://arxiv.org/abs/2510.20390)
+- [NeuralTouch: Neural Descriptors for Precise Sim-to-Real Tactile Robot Control](https://arxiv.org/abs/2510.20390)
 - [NLiPsCalib: An Efficient Calibration Framework for High-Fidelity 3D Reconstruction of Curved Visuotactile Sensors](https://arxiv.org/abs/2603.09319)
 - [Norm2Tex: Augmenting Visuo-Tactile Simulations with Texture](https://arxiv.org/abs/2609.25398)
 - [OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction](https://arxiv.org/abs/2509.26633)
@@ -166,6 +187,7 @@ papers_input = """
 - [Tactile Genesis: Exploring Tactile Sensors at Scale for Learning Dexterous Tasks](https://arxiv.org/abs/2606.22332)
 - [Tactile Modality Fusion for Vision-Language-Action Models](https://arxiv.org/abs/2603.14604)
 - [TactileLab: Efficient Shear-Sensitive Tactile Simulation for Dexterous Sim2Real Robotic Manipulation](https://shanluo.github.io/ViTacWorkshops/assets/accepted_paper/pdf/18.pdf)
+- [They See Me Rolling: High-Speed Event Vision-Based Tactile Roller Sensor for Large Surface Inspection](https://arxiv.org/abs/2507.19914)
 - [ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning](https://arxiv.org/abs/2610.37666)
 - [Towards Human-level Dexterous Teleoperation](https://arxiv.org/abs/2607.11481)
 - [Towards Human-Like Manipulation through RL-Augmented Teleoperation and Mixture-of-Dexterous-Experts VLA](https://arxiv.org/abs/2603.08122)
@@ -201,15 +223,24 @@ for title in titles:
     for word in title.split():
         cleaned_word = re.sub(r'[^a-zA-Z]', '', word).lower()  # Removing non-alphabetic characters and converting to lowercase
         if cleaned_word not in stopwords:
-            keywords.append(cleaned_word)
+            keywords.append(synonyms.get(cleaned_word, cleaned_word))
 
 # Counting keyword frequencies
 keyword_freq = Counter(keywords)
 
+# Color words by frequency: the more frequent, the darker the green
+max_freq = max(keyword_freq.values())
+
+def freq_color(word, **kwargs):
+    shade = 0.4 + 0.6 * (keyword_freq[word] / max_freq) ** 0.5  # skip the near-white end of the colormap
+    r, g, b, _ = plt.get_cmap("Greens")(shade, bytes=True)
+    return f"rgb({r}, {g}, {b})"
+
 # 4. Create the word cloud with landscape ratio and save it
 wordcloud = WordCloud(width=2000,
                       height=500,
-                      colormap="Greens",
+                      color_func=freq_color,
+                      random_state=42, # same layout on every run
                       background_color="rgba(255, 255, 255, 0)",
                       mode="RGBA").generate_from_frequencies(keyword_freq)
 plt.figure(figsize=(20,5))
