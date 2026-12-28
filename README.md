@@ -280,6 +280,8 @@ This curation covers a wide range of robotic manipulation tasks.
 <details>
 <summary><b>2026</b></summary>
 
+<img src="./asset/2026.png" width="100%" class="center"/>
+
 - [3D deformable surface reconstruction from visual and tactile input with geometric prior](https://shanluo.github.io/ViTacWorkshops/assets/accepted_paper/pdf/14.pdf)
 - [A Durable Vision-Based Tactile Fingertip for Robotic Manipulation](https://arxiv.org/abs/2608.24242)
 - [A Minimalist Retargeting-Guided Reinforcement Learning Recipe for Dexterous Manipulation](https://arxiv.org/abs/2607.11874)
