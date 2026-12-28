@@ -31,10 +31,13 @@ This curation covers a wide range of robotic manipulation tasks.
 
 ### Books/Tutorials - ML-based
 - [Learn-Robotics AI](https://learnrobotics.ai)
+- [Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI, Harvard CS249r](https://mlsysbook.ai) · [Github](https://github.com/harvard-edge/cs249r_book)
 - [Open Source Robotics](https://robotics.growbotics.ai/use-cases/educational-robotics)
+- [RoboCloud Hub](https://robocloud-dashboard.vercel.app/robot-learning)
 - [Robot Learning: From Fundamentals to Foundation Models, Oier Mees, ETH](https://cvg.ethz.ch/lectures/Robot-Learning) · [Video](https://www.youtube.com/watch?v=qvTP6T5oq1w) · [Github](https://github.com/mees-robot-learning-course/ethz-course-2026)
 - [Robotics Notebooks, Chong Liu](https://github.com/ImChong/Robotics_Notebooks)
 - [Robotics Center](https://www.roboticscenter.ai)
+- [Zero2Robot](https://zero2robot.com) · [Github](https://github.com/kaushikb11/zero2robot) · https://github.com/google-deepmind/mujoco/discussions/3398
 
 ## Surveys
 
@@ -86,7 +89,7 @@ This curation covers a wide range of robotic manipulation tasks.
 
 # Hardware Platforms 🦾
 
-> **See also:** [embodied.guide](https://embodied.guide/) · [LeRobotDepot](https://github.com/maximilienroberti/lerobotdepot) · [Robot descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions) · [Gepetto-Example Robot Data](https://github.com/Gepetto/example-robot-data)
+> **See also:** [embodied.guide](https://embodied.guide) · [LeRobotDepot](https://github.com/maximilienroberti/lerobotdepot) · [Robot descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions) · [Gepetto-Example Robot Data](https://github.com/Gepetto/example-robot-data) · [urdfbase](https://urdfbase.com/models) · [armour](https://armor.dc-engineer.com/gallery)
 <details><summary><b>End-Effectors</b></summary>
 
 > **See also:** [embodied.guide (Robot Hands)](https://embodied.guide/robot-hands/) · [Humanoid Hands Guide](https://humanoid.guide/hands) · [DexURDF](https://github.com/dexsuite/dex-urdf)
@@ -676,7 +679,6 @@ This curation covers a wide range of robotic manipulation tasks.
 
 - [![](https://img.shields.io/badge/BaiShuanghao-Awesome--Robotics--Manipulation-black?style=flat-square&logo=github)](https://github.com/BaiShuanghao/Awesome-Robotics-Manipulation) <img src="https://img.shields.io/github/stars/BaiShuanghao/Awesome-Robotics-Manipulation?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/cold--young-robotics_paper_daily-black?style=flat-square&logo=github)](https://github.com/cold-young/robotics_paper_daily) <img src="https://img.shields.io/github/stars/cold-young/robotics_paper_daily?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/Embodied--AI--Research--Index-lightblue?style=flat-square)](https://dld0621.github.io/Embodied-AI-Paper-Analysis) [![](https://img.shields.io/badge/Dld0621-Embodied--AI--Paper--Analysis-black?style=flat-square&logo=github)](https://github.com/Dld0621/Embodied-AI-Paper-Analysis) <img src="https://img.shields.io/github/stars/Dld0621/Embodied-AI-Paper-Analysis?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/GeorgeDu-vision--based--robotic--grasping-black?style=flat-square&logo=github)](https://github.com/GeorgeDu/vision-based-robotic-grasping) <img src="https://img.shields.io/github/stars/GeorgeDu/vision-based-robotic-grasping?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Github-dexterous--manipulation-black?style=flat-square&logo=github)](https://github.com/topics/dexterous-manipulation)
 - [![](https://img.shields.io/badge/Growbotics--AI-awesome--open--source--robotics-black?style=flat-square&logo=github)](https://github.com/Growbotics-AI/awesome-open-source-robotics) <img src="https://img.shields.io/github/stars/Growbotics-AI/awesome-open-source-robotics?style=flat-square&color=yellow">
@@ -778,6 +780,8 @@ This curation covers a wide range of robotic manipulation tasks.
 
 </details>
 
+[END BENCHMARKS]: #
+
 <details><summary><b>METRICS</b></summary>
 
 - [![](https://img.shields.io/badge/fishbotics-robometrics-black?style=flat-square&logo=github)](https://github.com/fishbotics/robometrics) <img src="https://img.shields.io/github/stars/fishbotics/robometrics?style=flat-square&color=yellow">
@@ -864,10 +868,17 @@ This curation covers a wide range of robotic manipulation tasks.
 <details><summary><b>Optimal control</b></summary>
 
 - [![](https://img.shields.io/badge/acados-acados-black?style=flat-square&logo=github)](https://github.com/acados/acados) <img src="https://img.shields.io/github/stars/acados/acados?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/ICube--Robotics-acados_solver_ros2-black?style=flat-square&logo=github)](https://github.com/ICube-Robotics/acados_solver_ros2) <img src="https://img.shields.io/github/stars/ICube-Robotics/acados_solver_ros2?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/astomodynamics-CDDP--cpp-black?style=flat-square&logo=github)](https://github.com/astomodynamics/CDDP-cpp) <img src="https://img.shields.io/github/stars/astomodynamics/CDDP-cpp?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/CoMMALab-pyroffi-black?style=flat-square&logo=github)](https://github.com/CoMMALab/pyroffi) <img src="https://img.shields.io/github/stars/CoMMALab/pyroffi?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/google-trajax-black?style=flat-square&logo=github)](https://github.com/google/trajax) <img src="https://img.shields.io/github/stars/google/trajax?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/ICube--Robotics-acados_solver_ros2-black?style=flat-square&logo=github)](https://github.com/ICube-Robotics/acados_solver_ros2) <img src="https://img.shields.io/github/stars/ICube-Robotics/acados_solver_ros2?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/imgeorgiev-ddp-black?style=flat-square&logo=github)](https://github.com/imgeorgiev/ddp) <img src="https://img.shields.io/github/stars/imgeorgiev/ddp?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/leggedrobotics-ocs2-black?style=flat-square&logo=github)](https://github.com/leggedrobotics/ocs2) <img src="https://img.shields.io/github/stars/leggedrobotics/ocs2?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/loco--3d-crocoddyl-black?style=flat-square&logo=github)](https://github.com/loco-3d/crocoddyl) <img src="https://img.shields.io/github/stars/loco-3d/crocoddyl?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/meco--group-fatrop-black?style=flat-square&logo=github)](https://github.com/meco-group/fatrop) <img src="https://img.shields.io/github/stars/meco-group/fatrop?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/pyomeca-bioptim-black?style=flat-square&logo=github)](https://github.com/pyomeca/bioptim) <img src="https://img.shields.io/github/stars/pyomeca/bioptim?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Simple--Robotics-aligator-black?style=flat-square&logo=github)](https://github.com/Simple-Robotics/aligator) <img src="https://img.shields.io/github/stars/Simple-Robotics/aligator?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/vincekurtz-drake_ddp-black?style=flat-square&logo=github)](https://github.com/vincekurtz/drake_ddp) <img src="https://img.shields.io/github/stars/vincekurtz/drake_ddp?style=flat-square&color=yellow">
 </details>
 
 <details><summary><b>Optimizing-based MPC</b></summary>
@@ -882,7 +893,8 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/cuRobo--MPC-lightblue?style=flat-square)](https://nvlabs.github.io/curobo) [![](https://img.shields.io/badge/NVlabs-curobo-black?style=flat-square&logo=github)](https://github.com/NVlabs/curobo) <img src="https://img.shields.io/github/stars/NVlabs/curobo?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/machines--in--motion-force_feedback_mpc-black?style=flat-square&logo=github)](https://github.com/machines-in-motion/force_feedback_mpc) <img src="https://img.shields.io/github/stars/machines-in-motion/force_feedback_mpc?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/machines--in--motion-croco_mpc_utils-black?style=flat-square&logo=github)](https://github.com/machines-in-motion/croco_mpc_utils) <img src="https://img.shields.io/github/stars/machines-in-motion/croco_mpc_utils?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/SemRoCo-giskardpy-black?style=flat-square&logo=github)](https://github.com/SemRoCo/giskardpy) <img src="https://img.shields.io/github/stars/SemRoCo/giskardpy?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/se--hwan-cusadi-black?style=flat-square&logo=github)](https://github.com/se-hwan/cusadi) <img src="https://img.shields.io/github/stars/se-hwan/cusadi?style=flat-square&color=yellow"> Torch + Casadi
+- [![](https://img.shields.io/badge/SemRoCo-giskardpy-black?style=flat-square&logo=github)](https://github.com/SemRoCo/giskardpy) <img src="https://img.shields.io/github/stars/SemRoCo/giskardpy?style=flat-square&color=yellow"> Casadi
 </details>
 
 <details><summary><b>Sampling-based MPC</b></summary>
@@ -893,6 +905,7 @@ This curation covers a wide range of robotic manipulation tasks.
   - [![](https://img.shields.io/badge/edvinmandrejev-Pi--MPPI-black?style=flat-square&logo=github)](https://github.com/edvinmandrejev/Pi-MPPI) <img src="https://img.shields.io/github/stars/edvinmandrejev/Pi-MPPI?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/patsyuk03-thesis_2025-black?style=flat-square&logo=github)](https://github.com/patsyuk03/thesis_2025) <img src="https://img.shields.io/github/stars/patsyuk03/thesis_2025?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/google--deepmind-mujoco_mpc-black?style=flat-square&logo=github)](https://github.com/google-deepmind/mujoco_mpc) <img src="https://img.shields.io/github/stars/google-deepmind/mujoco_mpc?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/johnviljoen-cusadi2-black?style=flat-square&logo=github)](https://github.com/johnviljoen/cusadi2) <img src="https://img.shields.io/github/stars/johnviljoen/cusadi2?style=flat-square&color=yellow"> MJX + Casadi
 - [![](https://img.shields.io/badge/tud--amr-gray?style=flat-square&logo=github)](https://github.com/tud-amr)
   - [![](https://img.shields.io/badge/biased--mppi-lightblue?style=flat-square)](https://autonomousrobots.nl/paper_websites/biased-mppi) [![](https://img.shields.io/badge/tud--amr-biased--mppi-black?style=flat-square&logo=github)](https://github.com/tud-amr/biased-mppi) <img src="https://img.shields.io/github/stars/tud-amr/biased-mppi?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/isaac--mppi-lightblue?style=flat-square)](https://autonomousrobots.nl/paper_websites/isaac-mppi) [![](https://img.shields.io/badge/tud--amr-mppi--isaac-black?style=flat-square&logo=github)](https://github.com/tud-amr/mppi-isaac) <img src="https://img.shields.io/github/stars/tud-amr/mppi-isaac?style=flat-square&color=yellow">
@@ -900,6 +913,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/vincekurtz-gpc-black?style=flat-square&logo=github)](https://github.com/vincekurtz/gpc) <img src="https://img.shields.io/github/stars/vincekurtz/gpc?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/vincekurtz-hydrax-black?style=flat-square&logo=github)](https://github.com/vincekurtz/hydrax) <img src="https://img.shields.io/github/stars/vincekurtz/hydrax?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/anindex-mtp-black?style=flat-square&logo=github)](https://github.com/anindex/mtp) <img src="https://img.shields.io/github/stars/anindex/mtp?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/yifanzhu95-contact_model_study-black?style=flat-square&logo=github)](https://github.com/yifanzhu95/contact_model_study) <img src="https://img.shields.io/github/stars/yifanzhu95/contact_model_study?style=flat-square&color=yellow"> MJW
 </details>
 
 <details><summary><b>Visuomotor Control</b></summary>
@@ -908,6 +922,8 @@ This curation covers a wide range of robotic manipulation tasks.
 </details>
 
 </details>
+
+[END CONTROLS]: #
 
 <details><summary><b>DYNAMICS</b></summary>
 
@@ -919,10 +935,13 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/frax-lightblue?style=flat-square)](https://arxiv.org/abs/2604.04310) [![](https://img.shields.io/badge/StanfordASL-frax-black?style=flat-square&logo=github)](https://github.com/StanfordASL/frax) <img src="https://img.shields.io/github/stars/StanfordASL/frax?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/GRiD-lightblue?style=flat-square)](https://a2r-lab.org/GRiD) [![](https://img.shields.io/badge/A2R--Lab-GRiD-black?style=flat-square&logo=github)](https://github.com/A2R-Lab/GRiD) <img src="https://img.shields.io/github/stars/A2R-Lab/GRiD?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/CoMMALab-GRiM-black?style=flat-square&logo=github)](https://github.com/CoMMALab/GRiM) <img src="https://img.shields.io/github/stars/CoMMALab/GRiM?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/jrl--umi3218-RBDyn-black?style=flat-square&logo=github)](https://github.com/jrl-umi3218/RBDyn) <img src="https://img.shields.io/github/stars/jrl-umi3218/RBDyn?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/mc_rtc-lightblue?style=flat-square)](https://jrl-umi3218.github.io/mc_rtc) [![](https://img.shields.io/badge/jrl--umi3218-mc_rtc-black?style=flat-square&logo=github)](https://github.com/jrl-umi3218/mc_rtc) <img src="https://img.shields.io/github/stars/jrl-umi3218/mc_rtc?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/LAAS--CNRS-Pinocchio-lightblue?style=flat-square)](https://stack-of-tasks.github.io/pinocchio) [![](https://img.shields.io/badge/stack--of--tasks-pinocchio-black?style=flat-square&logo=github)](https://github.com/stack-of-tasks/pinocchio) <img src="https://img.shields.io/github/stars/stack-of-tasks/pinocchio?style=flat-square&color=yellow">
-   - [![](https://img.shields.io/badge/gepetto-jnrh2023-black?style=flat-square&logo=github)](https://github.com/gepetto/jnrh2023) <img src="https://img.shields.io/github/stars/gepetto/jnrh2023?style=flat-square&color=yellow">
-   - [![](https://img.shields.io/badge/gepetto-supaero2025-black?style=flat-square&logo=github)](https://github.com/gepetto/supaero2025) <img src="https://img.shields.io/github/stars/gepetto/supaero2025?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/gepetto-jnrh2023-black?style=flat-square&logo=github)](https://github.com/gepetto/jnrh2023) <img src="https://img.shields.io/github/stars/gepetto/jnrh2023?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/gepetto-supaero2025-black?style=flat-square&logo=github)](https://github.com/gepetto/supaero2025) <img src="https://img.shields.io/github/stars/gepetto/supaero2025?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/loco--3d-crocoddyl-black?style=flat-square&logo=github)](https://github.com/loco-3d/crocoddyl) <img src="https://img.shields.io/github/stars/loco-3d/crocoddyl?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/placo-lightblue?style=flat-square)](https://placo.readthedocs.io/en/latest/dynamics/introduction.html) [![](https://img.shields.io/badge/rhoban-placo-black?style=flat-square&logo=github)](https://github.com/rhoban/placo) <img src="https://img.shields.io/github/stars/rhoban/placo?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/roahmlab-RobustMovers-black?style=flat-square&logo=github)](https://github.com/roahmlab/RobustMovers/tree/main/Dynamics) <img src="https://img.shields.io/github/stars/roahmlab/RobustMovers?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/Simple--Robotics-contactbench-black?style=flat-square&logo=github)](https://github.com/Simple-Robotics/contactbench) <img src="https://img.shields.io/github/stars/Simple-Robotics/contactbench?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/Simple--Robotics-Simple-black?style=flat-square&logo=github)](https://github.com/Simple-Robotics/Simple) <img src="https://img.shields.io/github/stars/Simple-Robotics/Simple?style=flat-square&color=yellow">
@@ -930,7 +949,10 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/ManipulaPy-lightblue?style=flat-square)](https://manipulapy.readthedocs.io) [![](https://img.shields.io/badge/boelnasr-ManipulaPy-black?style=flat-square&logo=github)](https://github.com/boelnasr/ManipulaPy) <img src="https://img.shields.io/github/stars/boelnasr/ManipulaPy?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/MIT-Drake-lightblue?style=flat-square)](https://drake.mit.edu) [![](https://img.shields.io/badge/RobotLocomotion-drake-black?style=flat-square&logo=github)](https://github.com/RobotLocomotion/drake) <img src="https://img.shields.io/github/stars/RobotLocomotion/drake?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/Director--of--G-quasistatic_simulator-black?style=flat-square&logo=github)](https://github.com/Director-of-G/quasistatic_simulator) <img src="https://img.shields.io/github/stars/Director-of-G/quasistatic_simulator?style=flat-square&color=yellow">
-  - [![](https://img.shields.io/badge/RussTedrake/manipulation-black?style=flat-square&logo=github)](https://github.com/RussTedrake/manipulation) <img src="https://img.shields.io/github/stars/RussTedrake/manipulation?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/RussTedrake-manipulation-black?style=flat-square&logo=github)](https://github.com/RussTedrake/manipulation) <img src="https://img.shields.io/github/stars/RussTedrake/manipulation?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/rbdl-rbdl-black?style=flat-square&logo=github)](https://github.com/rbdl/rbdl) <img src="https://img.shields.io/github/stars/rbdl/rbdl?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/pyomeca-biorbd-black?style=flat-square&logo=github)](https://github.com/pyomeca/biorbd) <img src="https://img.shields.io/github/stars/pyomeca/biorbd?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/pyomeca-biorbd--tutorial-black?style=flat-square&logo=github)](https://github.com/pyomeca/biorbd-tutorial) <img src="https://img.shields.io/github/stars/pyomeca/biorbd-tutorial?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/rpiRobotics-rpi_general_robotics_toolbox_py-black?style=flat-square&logo=github)](https://github.com/rpiRobotics/rpi_general_robotics_toolbox_py) <img src="https://img.shields.io/github/stars/rpiRobotics/rpi_general_robotics_toolbox_py?style=flat-square&color=yellow">
 
 <details><summary><b>Dynamics: System Identification</b></summary>
@@ -950,38 +972,21 @@ This curation covers a wide range of robotic manipulation tasks.
 
 </details>
 
+[END DYNAMICS]: #
+
 <details><summary><b>KINEMATICS</b></summary>
 <a id="kinematics"/>
 
 - [![](https://img.shields.io/badge/CoMMALab-cricket-black?style=flat-square&logo=github)](https://github.com/CoMMALab/cricket) <img src="https://img.shields.io/github/stars/CoMMALab/cricket?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/frax-lightblue?style=flat-square)](https://arxiv.org/abs/2604.04310) [![](https://img.shields.io/badge/StanfordASL-frax-black?style=flat-square&logo=github)](https://github.com/StanfordASL/frax) <img src="https://img.shields.io/github/stars/StanfordASL/frax?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Holistic--Mobile--Manipulation-lightblue?style=flat-square)](https://jhavl.github.io/holistic) [![](https://img.shields.io/badge/jhavl-dkt-black?style=flat-square&logo=github)](https://github.com/jhavl/dkt) <img src="https://img.shields.io/github/stars/jhavl/dkt?style=flat-square&color=yellow"> [![](https://img.shields.io/badge/petercorke-robotics--toolbox--python-black?style=flat-square&logo=github)](https://github.com/petercorke/robotics-toolbox-python) <img src="https://img.shields.io/github/stars/petercorke/robotics-toolbox-python?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/IKFlow-lightblue?style=flat-square)](https://sites.google.com/view/ikflow) [![](https://img.shields.io/badge/jstmn-ikflow-black?style=flat-square&logo=github)](https://github.com/jstmn/ikflow) <img src="https://img.shields.io/github/stars/jstmn/ikflow?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/KaRMA-lightblue?style=flat-square)](https://martinpeticco.com/karma) [![](https://img.shields.io/badge/mfpeticco-karma--hand--metric-black?style=flat-square&logo=github)](https://github.com/mfpeticco/karma-hand-metric) <img src="https://img.shields.io/github/stars/mfpeticco/karma-hand-metric?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/ManipulaPy--TracIK-lightblue?style=flat-square)](https://manipulapy.readthedocs.io) [![](https://img.shields.io/badge/boelnasr-ManipulaPy-black?style=flat-square&logo=github)](https://github.com/boelnasr/ManipulaPy/blob/main/ManipulaPy/trac_ik.py) <img src="https://img.shields.io/github/stars/boelnasr/ManipulaPy?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/mink-lightblue?style=flat-square)](https://kevinzakka.github.io/mink) [![](https://img.shields.io/badge/kevinzakka-mink-black?style=flat-square&logo=github)](https://github.com/kevinzakka/mink) <img src="https://img.shields.io/github/stars/kevinzakka/mink?style=flat-square&color=yellow"> MuJoCo
-  - [![](https://img.shields.io/badge/Minc-lightblue?style=flat-square)]() [![](https://img.shields.io/badge/martantoine-Minc-black?style=flat-square&logo=github)](https://github.com/martantoine/Minc) <img src="https://img.shields.io/github/stars/martantoine/Minc?style=flat-square&color=yellow">
-  - [![](https://img.shields.io/badge/mink--warp-lightblue?style=flat-square)](https://simeon-ned.github.io/mink-warp) [![](https://img.shields.io/badge/simeon--ned-mink--warp-black?style=flat-square&logo=github)](https://github.com/simeon-ned/mink-warp) <img src="https://img.shields.io/github/stars/simeon-ned/mink-warp?style=flat-square&color=yellow">
-  - [![](https://img.shields.io/badge/mjinx-lightblue?style=flat-square)](https://based-robotics.github.io/mjinx) [![](https://img.shields.io/badge/based--robotics-mjinx-black?style=flat-square&logo=github)](https://github.com/based-robotics/mjinx) <img src="https://img.shields.io/github/stars/based-robotics/mjinx?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/neka--nat-kinpy-black?style=flat-square&logo=github)](https://github.com/neka-nat/kinpy) <img src="https://img.shields.io/github/stars/neka-nat/kinpy?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/NVlabs-cuRobo--Kinematics-lightblue?style=flat-square)](https://nvlabs.github.io/curobo) [![](https://img.shields.io/badge/NVlabs-curobo-black?style=flat-square&logo=github)](https://github.com/NVlabs/curobo/tree/main/curobo/_src/robot/kinematics) <img src="https://img.shields.io/github/stars/NVlabs/curobo?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/OInK-lightblue?style=flat-square)](https://roboplan.readthedocs.io/en/latest/concepts/inverse_kinematics.html#oink-optimal-inverse-kinematics) [![](https://img.shields.io/badge/open--planning-roboplan-black?style=flat-square&logo=github)](https://github.com/open-planning/roboplan/tree/main/roboplan_oinks) <img src="https://img.shields.io/github/stars/open-planning/roboplan?style=flat-square&color=yellow"> Pinocchio
-- [![](https://img.shields.io/badge/pick_ik-lightblue?style=flat-square)](https://ieeexplore.ieee.org/document/8460799) [![](https://img.shields.io/badge/picknikrobotics-pick_ik-black?style=flat-square&logo=github)](https://github.com/picknikrobotics/pick_ik) <img src="https://img.shields.io/github/stars/picknikrobotics/pick_ik?style=flat-square&color=yellow">
-  - [![](https://img.shields.io/badge/TAMS--Group-bio_ik-black?style=flat-square&logo=github)](https://github.com/TAMS-Group/bio_ik) <img src="https://img.shields.io/github/stars/TAMS-Group/bio_ik?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/pink-lightblue?style=flat-square)](https://scaron.info/robotics/differential-inverse-kinematics.html) [![](https://img.shields.io/badge/stephane--caron-pink-black?style=flat-square&logo=github)](https://github.com/stephane-caron/pink) <img src="https://img.shields.io/github/stars/stephane-caron/pink?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/placo-lightblue?style=flat-square)](https://placo.readthedocs.io) [![](https://img.shields.io/badge/rhoban-placo-black?style=flat-square&logo=github)](https://github.com/rhoban/placo) <img src="https://img.shields.io/github/stars/rhoban/placo?style=flat-square&color=yellow"> Pinocchio
 - [![](https://img.shields.io/badge/pyroki-lightblue?style=flat-square)](https://pyroki-toolkit.github.io) [![](https://img.shields.io/badge/chungmin99-pyroki-black?style=flat-square&logo=github)](https://github.com/chungmin99/pyroki) <img src="https://img.shields.io/github/stars/chungmin99/pyroki?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/CoMMALab-pyroffi-black?style=flat-square&logo=github)](https://github.com/CoMMALab/pyroffi) <img src="https://img.shields.io/github/stars/CoMMALab/pyroffi?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/RCIK-lightblue?style=flat-square)](https://sglab.kaist.ac.kr/RCIK) [![](https://img.shields.io/badge/cheulkang-RCIK-black?style=flat-square&logo=github)](https://github.com/cheulkang/RCIK) <img src="https://img.shields.io/github/stars/cheulkang/RCIK?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/Simple--Robotics-LoIK-black?style=flat-square&logo=github)](https://github.com/Simple-Robotics/LoIK) <img src="https://img.shields.io/github/stars/Simple-Robotics/LoIK?style=flat-square&color=yellow"> Pinocchio
 - [![](https://img.shields.io/badge/UM--ARM--Lab-pytorch_kinematics-black?style=flat-square&logo=github)](https://github.com/UM-ARM-Lab/pytorch_kinematics) <img src="https://img.shields.io/github/stars/UM-ARM-Lab/pytorch_kinematics?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/utiasSTARS-GraphIK-black?style=flat-square&logo=github)](https://github.com/utiasSTARS/GraphIK) <img src="https://img.shields.io/github/stars/utiasSTARS/GraphIK?style=flat-square&color=yellow">
-  - [![](https://img.shields.io/badge/utiasSTARS-generative--graphik-black?style=flat-square&logo=github)](https://github.com/utiasSTARS/generative-graphik) <img src="https://img.shields.io/github/stars/utiasSTARS/generative-graphik?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/RelaxedIK-lightblue?style=flat-square)](https://yepw.github.io/relaxed-ik-web-demo) [![](https://img.shields.io/badge/uwgraphics-relaxed_ik_core-black?style=flat-square&logo=github)](https://github.com/uwgraphics/relaxed_ik_core/tree/ranged-ik) <img src="https://img.shields.io/github/stars/uwgraphics/relaxed_ik_core?style=flat-square&color=yellow">
-  - [![](https://img.shields.io/badge/uwgraphics-arm_coverage-black?style=flat-square&logo=github)](https://github.com/uwgraphics/arm_coverage) <img src="https://img.shields.io/github/stars/uwgraphics/arm_coverage?style=flat-square&color=yellow">
-  - [![](https://img.shields.io/badge/uwgraphics-IKLink-black?style=flat-square&logo=github)](https://github.com/uwgraphics/IKLink) <img src="https://img.shields.io/github/stars/uwgraphics/IKLink?style=flat-square&color=yellow">
-  - [![](https://img.shields.io/badge/uwgraphics-IKLink--Anytime-black?style=flat-square&logo=github)](https://github.com/uwgraphics/IKLink/tree/anytime)
-  - [![](https://img.shields.io/badge/ZJUTongYang-minReconfigTaskSpaceTracking-black?style=flat-square&logo=github)](https://github.com/ZJUTongYang/minReconfigTaskSpaceTracking) <img src="https://img.shields.io/github/stars/ZJUTongYang/minReconfigTaskSpaceTracking?style=flat-square&color=yellow">
 
 <details><summary><b>Kinematics: Analytic IK</b></summary>
 <a id="analytic_ik"/>
@@ -996,7 +1001,43 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/personalrobotics-ssik-black?style=flat-square&logo=github)](https://github.com/personalrobotics/ssik) <img src="https://img.shields.io/github/stars/personalrobotics/ssik?style=flat-square&color=yellow">
 </details>
 
+<details><summary><b>Kinematics: Numerical IK</b></summary>
+<a id="numerical_ik"/>
+
+- [![](https://img.shields.io/badge/ikpy-lightblue?style=flat-square)](https://phylliade.github.io/ikpy) [![](https://img.shields.io/badge/jhavl-dkt-black?style=flat-square&logo=github)](https://github.com/Phylliade/ikpy) <img src="https://img.shields.io/github/stars/Phylliade/ikpy?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/ManipulaPy--TracIK-lightblue?style=flat-square)](https://manipulapy.readthedocs.io) [![](https://img.shields.io/badge/boelnasr-ManipulaPy-black?style=flat-square&logo=github)](https://github.com/boelnasr/ManipulaPy/blob/main/ManipulaPy/trac_ik.py) <img src="https://img.shields.io/github/stars/boelnasr/ManipulaPy?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/mink-lightblue?style=flat-square)](https://kevinzakka.github.io/mink) [![](https://img.shields.io/badge/kevinzakka-mink-black?style=flat-square&logo=github)](https://github.com/kevinzakka/mink) <img src="https://img.shields.io/github/stars/kevinzakka/mink?style=flat-square&color=yellow"> MuJoCo
+  - [![](https://img.shields.io/badge/Minc-lightblue?style=flat-square)]() [![](https://img.shields.io/badge/martantoine-Minc-black?style=flat-square&logo=github)](https://github.com/martantoine/Minc) <img src="https://img.shields.io/github/stars/martantoine/Minc?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/mink--warp-lightblue?style=flat-square)](https://simeon-ned.github.io/mink-warp) [![](https://img.shields.io/badge/simeon--ned-mink--warp-black?style=flat-square&logo=github)](https://github.com/simeon-ned/mink-warp) <img src="https://img.shields.io/github/stars/simeon-ned/mink-warp?style=flat-square&color=yellow"> MJW
+  - [![](https://img.shields.io/badge/mjinx-lightblue?style=flat-square)](https://based-robotics.github.io/mjinx) [![](https://img.shields.io/badge/based--robotics-mjinx-black?style=flat-square&logo=github)](https://github.com/based-robotics/mjinx) <img src="https://img.shields.io/github/stars/based-robotics/mjinx?style=flat-square&color=yellow"> MJX
+- [![](https://img.shields.io/badge/OInK-lightblue?style=flat-square)](https://roboplan.readthedocs.io/en/latest/concepts/inverse_kinematics.html#oink-optimal-inverse-kinematics) [![](https://img.shields.io/badge/open--planning-roboplan-black?style=flat-square&logo=github)](https://github.com/open-planning/roboplan/tree/main/roboplan_oinks) <img src="https://img.shields.io/github/stars/open-planning/roboplan?style=flat-square&color=yellow"> Pinocchio
+- [![](https://img.shields.io/badge/pick_ik-lightblue?style=flat-square)](https://ieeexplore.ieee.org/document/8460799) [![](https://img.shields.io/badge/picknikrobotics-pick_ik-black?style=flat-square&logo=github)](https://github.com/picknikrobotics/pick_ik) <img src="https://img.shields.io/github/stars/picknikrobotics/pick_ik?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/TAMS--Group-bio_ik-black?style=flat-square&logo=github)](https://github.com/TAMS-Group/bio_ik) <img src="https://img.shields.io/github/stars/TAMS-Group/bio_ik?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/pink-lightblue?style=flat-square)](https://scaron.info/robotics/differential-inverse-kinematics.html) [![](https://img.shields.io/badge/stephane--caron-pink-black?style=flat-square&logo=github)](https://github.com/stephane-caron/pink) <img src="https://img.shields.io/github/stars/stephane-caron/pink?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/RelaxedIK-lightblue?style=flat-square)](https://yepw.github.io/relaxed-ik-web-demo) [![](https://img.shields.io/badge/uwgraphics-relaxed_ik_core-black?style=flat-square&logo=github)](https://github.com/uwgraphics/relaxed_ik_core/tree/ranged-ik) <img src="https://img.shields.io/github/stars/uwgraphics/relaxed_ik_core?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/uwgraphics-arm_coverage-black?style=flat-square&logo=github)](https://github.com/uwgraphics/arm_coverage) <img src="https://img.shields.io/github/stars/uwgraphics/arm_coverage?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/uwgraphics-IKLink-black?style=flat-square&logo=github)](https://github.com/uwgraphics/IKLink) <img src="https://img.shields.io/github/stars/uwgraphics/IKLink?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/uwgraphics-IKLink--Anytime-black?style=flat-square&logo=github)](https://github.com/uwgraphics/IKLink/tree/anytime)
+  - [![](https://img.shields.io/badge/ZJUTongYang-minReconfigTaskSpaceTracking-black?style=flat-square&logo=github)](https://github.com/ZJUTongYang/minReconfigTaskSpaceTracking) <img src="https://img.shields.io/github/stars/ZJUTongYang/minReconfigTaskSpaceTracking?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/Simple--Robotics-LoIK-black?style=flat-square&logo=github)](https://github.com/Simple-Robotics/LoIK) <img src="https://img.shields.io/github/stars/Simple-Robotics/LoIK?style=flat-square&color=yellow"> Pinocchio
+- [![](https://img.shields.io/badge/utiasSTARS-GraphIK-black?style=flat-square&logo=github)](https://github.com/utiasSTARS/GraphIK) <img src="https://img.shields.io/github/stars/utiasSTARS/GraphIK?style=flat-square&color=yellow">
 </details>
+
+<details><summary><b>Kinematics: Neural IK</b></summary>
+<a id="neural_ik"/>
+
+- [![](https://img.shields.io/badge/gbionics-adam--neural_ik-black?style=flat-square&logo=github)](https://github.com/gbionics/adam/blob/main/examples/neural_ik.py) <img src="https://img.shields.io/github/stars/gbionics/adam?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/IKFlow-lightblue?style=flat-square)](https://sites.google.com/view/ikflow) [![](https://img.shields.io/badge/jstmn-ikflow-black?style=flat-square&logo=github)](https://github.com/jstmn/ikflow) <img src="https://img.shields.io/github/stars/jstmn/ikflow?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/CoMMALab-pyroffi--ikflow-black?style=flat-square&logo=github)](https://github.com/CoMMALab/pyroffi/blob/main/train_learned_ik.py) <img src="https://img.shields.io/github/stars/CoMMALab/pyroffi?style=flat-square&color=yellow">
+[![](https://img.shields.io/badge/OmarJItani-Deep--Neural--Network--for--Solving--the--Inverse--Kinematics--Problem-black?style=flat-square&logo=github)](https://github.com/OmarJItani/Deep-Neural-Network-for-Solving-the-Inverse-Kinematics-Problem) <img src="https://img.shields.io/github/stars/OmarJItani/Deep-Neural-Network-for-Solving-the-Inverse-Kinematics-Problem?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/RCIK-lightblue?style=flat-square)](https://sglab.kaist.ac.kr/RCIK) [![](https://img.shields.io/badge/cheulkang-RCIK-black?style=flat-square&logo=github)](https://github.com/cheulkang/RCIK) <img src="https://img.shields.io/github/stars/cheulkang/RCIK?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/utiasSTARS-ConstraintIK-black?style=flat-square&logo=github)](https://github.com/utiasSTARS/ConstraintIK) <img src="https://img.shields.io/github/stars/utiasSTARS/ConstraintIK?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/utiasSTARS-generative--graphik-black?style=flat-square&logo=github)](https://github.com/utiasSTARS/generative-graphik) <img src="https://img.shields.io/github/stars/utiasSTARS/generative-graphik?style=flat-square&color=yellow">
+</details>
+
+</details>
+
+[END KINEMATICS]: #
 
 <details><summary><b>LEARNING</b></summary>
 
@@ -1203,6 +1244,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/Gemini--Robotics-lightblue?style=flat-square)](https://deepmind.google/models/gemini-robotics) [![](https://img.shields.io/badge/google--gemini-cookbook-black?style=flat-square&logo=github)](https://github.com/google-gemini/cookbook) <img src="https://img.shields.io/github/stars/google-gemini/cookbook?style=flat-square&color=yellow"> [![](https://img.shields.io/badge/Guides-gray?style=flat-square&logo=googlecolab)](https://colab.research.google.com/github/google-gemini/cookbook/blob/main/quickstarts/gemini-robotics-er.ipynb)
   - [![](https://img.shields.io/badge/google--deepmind-gemini--robotics--sdk-black?style=flat-square&logo=github)](https://github.com/google-deepmind/gemini-robotics-sdk) <img src="https://img.shields.io/github/stars/google-deepmind/gemini-robotics-sdk?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Genesis--Learning-lightblue?style=flat-square)](https://genesis-world.readthedocs.io/en/latest/user_guide/getting_started/manipulation.html)
+  - [![](https://img.shields.io/badge/Eden-lightblue?style=flat-square)](https://embodied-ai-nexus.github.io/Eden) [![](https://img.shields.io/badge/embodied--ai--nexus-Eden-black?style=flat-square&logo=github)](https://github.com/embodied-ai-nexus/Eden) <img src="https://img.shields.io/github/stars/embodied-ai-nexus/Eden?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/Jcouronne-Genesis--IL-black?style=flat-square&logo=github)](https://github.com/Jcouronne/Genesis-IL) <img src="https://img.shields.io/github/stars/Jcouronne/Genesis-IL?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/Jcouronne-Genesis--RL-black?style=flat-square&logo=github)](https://github.com/Jcouronne/Genesis-RL) <img src="https://img.shields.io/github/stars/Jcouronne/Genesis-RL?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/rsamf-add--gym-black?style=flat-square&logo=github)](https://github.com/rsamf/add-gym) <img src="https://img.shields.io/github/stars/rsamf/add-gym?style=flat-square&color=yellow">
@@ -1213,6 +1255,7 @@ This curation covers a wide range of robotic manipulation tasks.
   - [![](https://img.shields.io/badge/unitreerobotics-unitree_rl_gym-black?style=flat-square&logo=github)](https://github.com/unitreerobotics/unitree_rl_gym) <img src="https://img.shields.io/github/stars/unitreerobotics/unitree_rl_gym?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/IsaacLab-lightblue?style=flat-square)](https://isaac-sim.github.io/IsaacLab) [![](https://img.shields.io/badge/isaac--sim-IsaacLab-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacLab) <img src="https://img.shields.io/github/stars/isaac-sim/IsaacLab?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/elle--miller-multimodal_rl-black?style=flat-square&logo=github)](https://github.com/elle-miller/multimodal_rl) <img src="https://img.shields.io/github/stars/elle-miller/multimodal_rl?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/EmbodiedSWE-lightblue?style=flat-square)](https://embodiedswe.github.io) [![](https://img.shields.io/badge/EmbodiedSWE-EmbodiedSWE-black?style=flat-square&logo=github)](https://github.com/EmbodiedSWE/EmbodiedSWE) <img src="https://img.shields.io/github/stars/EmbodiedSWE/EmbodiedSWE?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/isaac--sim-IsaacLab--Arena-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacLab-Arena) <img src="https://img.shields.io/github/stars/isaac-sim/IsaacLab-Arena?style=flat-square&color=yellow">
     - [![](https://img.shields.io/badge/isaac--sim-IsaacLabEvalTasks-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacLabEvalTasks) <img src="https://img.shields.io/github/stars/isaac-sim/IsaacLabEvalTasks?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/LW--Lab-lightblue?style=flat-square)](https://lightwheel.ai/lw-lab) [![](https://img.shields.io/badge/LightwheelAI-black?style=flat-square&logo=github)](https://github.com/LightwheelAI)
@@ -1244,6 +1287,7 @@ This curation covers a wide range of robotic manipulation tasks.
   - [![](https://img.shields.io/badge/RoboTurk-lightblue?style=flat-square)](https://roboturk.stanford.edu)
 - [![](https://img.shields.io/badge/RobotControlStack-robot--control--stack-black?style=flat-square&logo=github)](https://github.com/RobotControlStack/robot-control-stack) <img src="https://img.shields.io/github/stars/RobotControlStack/robot-control-stack?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/RoboSimStudio-lightblue?style=flat-square)](https://robosimstudio.github.io) [![](https://img.shields.io/badge/robosimstudio-robosimstudio-black?style=flat-square&logo=github)](https://github.com/robosimstudio/robosimstudio) <img src="https://img.shields.io/github/stars/robosimstudio/robosimstudio?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/VABAR-lightblue?style=flat-square)](https://berkeleyautomation.github.io/vabar-website) [![](https://img.shields.io/badge/BerkeleyAutomation-VABAR-black?style=flat-square&logo=github)](https://github.com/BerkeleyAutomation/VABAR) <img src="https://img.shields.io/github/stars/BerkeleyAutomation/VABAR?style=flat-square&color=yellow"> A Variational Automation Benchmark for Agentic Robotics
 - [![](https://img.shields.io/badge/SPiRL-lightblue?style=flat-square)](https://clvrai.github.io/spirl) [![](https://img.shields.io/badge/clvrai-spirl-black?style=flat-square&logo=github)](https://github.com/clvrai/spirl) <img src="https://img.shields.io/github/stars/clvrai/spirl?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/SkiLD-lightblue?style=flat-square)](https://clvrai.github.io/skild) [![](https://img.shields.io/badge/clvrai-skild-black?style=flat-square&logo=github)](https://github.com/clvrai/skild) <img src="https://img.shields.io/github/stars/clvrai/skild?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/SkiMo-lightblue?style=flat-square)](https://clvrai.github.io/skimo) [![](https://img.shields.io/badge/clvrai-skimo-black?style=flat-square&logo=github)](https://github.com/clvrai/skimo) <img src="https://img.shields.io/github/stars/clvrai/skimo?style=flat-square&color=yellow">
@@ -1269,7 +1313,7 @@ This curation covers a wide range of robotic manipulation tasks.
   - [![](https://img.shields.io/badge/KODex-lightblue?style=flat-square)](https://sites.google.com/view/kodex-corl) [![](https://img.shields.io/badge/GT--STAR--Lab-KODex-black?style=flat-square&logo=github)](https://github.com/GT-STAR-Lab/KODex) <img src="https://img.shields.io/github/stars/GT-STAR-Lab/KODex?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DexHandDiff-lightblue?style=flat-square)](https://dexdiffuser.github.io) [![](https://img.shields.io/badge/Liang--ZX-DexHandDiff-black?style=flat-square&logo=github)](https://github.com/Liang-ZX/DexHandDiff) <img src="https://img.shields.io/github/stars/Liang-ZX/DexHandDiff?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DextrAH--G-lightblue?style=flat-square)](https://sites.google.com/view/dextrah-g) [![](https://img.shields.io/badge/Pixels--to--Action--Dexterous--Arm--Hand--Grasping--with--Geometric--Fabrics-darkred?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2401.12496)
-  - [![](https://img.shields.io/badge/DextrAH--RGB-lightblue?style=flat-square)](https://dextrah-rgb.github.io) [![](https://img.shields.io/badge/NVlabs-DEXTRAH-black?style=flat-square&logo=github)](https://github.com/NVlabs/DEXTRAH) <img src="https://img.shields.io/github/stars/NVlabs/DEXTRAH?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/DextrAH--RGB-lightblue?style=flat-square)](https://dextrah-rgb.github.io) [![](https://img.shields.io/badge/ADEPT-lightblue?style=flat-square)](https://adept-dexterity.github.io) [![](https://img.shields.io/badge/NVlabs-Dex-black?style=flat-square&logo=github)](https://github.com/NVlabs/Dex) <img src="https://img.shields.io/github/stars/NVlabs/Dex?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Gentle--Grasping-lightblue?style=flat-square)](https://lasr.org/research/gentle-grasping) [![](https://img.shields.io/badge/Learning--Gentle--Grasping--Using--Vision--Sound--and--Touch-darkred?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2503.07926)
 - [![](https://img.shields.io/badge/GeorgeDu-vision--based--robotic--grasping-black?style=flat-square&logo=github)](https://github.com/GeorgeDu/vision-based-robotic-grasping) <img src="https://img.shields.io/github/stars/GeorgeDu/vision-based-robotic-grasping?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/GraspXL-lightblue?style=flat-square)](https://eth-ait.github.io/graspxl) [![](https://img.shields.io/badge/zdchan-graspxl-black?style=flat-square&logo=github)](https://github.com/zdchan/graspxl) <img src="https://img.shields.io/github/stars/zdchan/graspxl?style=flat-square&color=yellow">
@@ -1345,6 +1389,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/HuDOR-lightblue?style=flat-square)](https://object-rewards.github.io) [![](https://img.shields.io/badge/irmakguzey-object--rewards-black?style=flat-square&logo=github)](https://github.com/irmakguzey/object-rewards) <img src="https://img.shields.io/github/stars/irmakguzey/object-rewards?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Msornerrrr-in--hand--rotation--mjlab-black?style=flat-square&logo=github)](https://github.com/Msornerrrr/in-hand-rotation-mjlab) <img src="https://img.shields.io/github/stars/Msornerrrr/in-hand-rotation-mjlab?style=flat-square&color=yellow"> mjlab
 - [![](https://img.shields.io/badge/penspin-lightblue?style=flat-square)](https://penspin.github.io) [![](https://img.shields.io/badge/HaozhiQi-penspin-black?style=flat-square&logo=github)](https://github.com/HaozhiQi/penspin) <img src="https://img.shields.io/github/stars/HaozhiQi/penspin?style=flat-square&color=yellow"> IsaacGym
+- [![](https://img.shields.io/badge/RGMC--XL--team-inhand_reorientation-lightblue?style=flat-square)](https://rgmc-xl-team.github.io/inhand_reorientation) [![](https://img.shields.io/badge/RGMC--XL--team-inhand_reorientation-black?style=flat-square&logo=github)](https://github.com/RGMC-XL-team/inhand_reorientation) <img src="https://img.shields.io/github/stars/RGMC-XL-team/inhand_reorientation?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/RotateIt-lightblue?style=flat-square)](https://haozhi.io/rotateit) [![](https://img.shields.io/badge/General--In--Hand--Object--Rotation--with--Vision--and--Touch-darkred?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2309.09979)
 - [![](https://img.shields.io/badge/RoTO-lightblue?style=flat-square)](https://elle-miller.github.io/tactile_rl) [![](https://img.shields.io/badge/elle--miller-roto-black?style=flat-square&logo=github)](https://github.com/elle-miller/roto) <img src="https://img.shields.io/github/stars/elle-miller/roto?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/elle--miller-roto_paper_results-black?style=flat-square&logo=github)](https://github.com/elle-miller/roto_paper_results) <img src="https://img.shields.io/github/stars/elle-miller/roto_paper_results?style=flat-square&color=yellow">
@@ -1378,7 +1423,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/CORN-lightblue?style=flat-square)](https://sites.google.com/view/contact-non-prehensile) [![](https://img.shields.io/badge/iMSquared-corn-black?style=flat-square&logo=github)](https://github.com/iMSquared/corn) <img src="https://img.shields.io/github/stars/iMSquared/corn?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DexTouch-lightblue?style=flat-square)](https://lee-kangwon.github.io/dextouch) [![](https://img.shields.io/badge/Learning--to--Seek--and--Manipulate--Objects--with--Tactile--Dexterity-darkred?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2401.12496)
 - [![](https://img.shields.io/badge/DextrAH--G-lightblue?style=flat-square)](https://sites.google.com/view/dextrah-g) [![](https://img.shields.io/badge/Pixels--to--Action--Dexterous--Arm--Hand--Grasping--with--Geometric--Fabrics-darkred?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2401.12496)
-- [![](https://img.shields.io/badge/DextrAH--RGB-lightblue?style=flat-square)](https://dextrah-rgb.github.io) [![](https://img.shields.io/badge/NVlabs-DEXTRAH-black?style=flat-square&logo=github)](https://github.com/NVlabs/DEXTRAH) <img src="https://img.shields.io/github/stars/NVlabs/DEXTRAH?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/DextrAH--RGB-lightblue?style=flat-square)](https://dextrah-rgb.github.io) [![](https://img.shields.io/badge/ADEPT-lightblue?style=flat-square)](https://adept-dexterity.github.io) [![](https://img.shields.io/badge/NVlabs-Dex-black?style=flat-square&logo=github)](https://github.com/NVlabs/Dex) <img src="https://img.shields.io/github/stars/NVlabs/Dex?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DeXtreme-lightblue?style=flat-square)](https://dextreme.org) [![](https://img.shields.io/badge/isaac--sim-IsaacGymEnvs--dextreme-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacGymEnvs/tree/main/isaacgymenvs/tasks/dextreme) <img src="https://img.shields.io/github/stars/isaac-sim/IsaacGymEnvs?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DiffRedMax-lightblue?style=flat-square)](https://tactilesim.csail.mit.edu) [![](https://img.shields.io/badge/eanswer-DiffHand-black?style=flat-square&logo=github)](https://github.com/eanswer/DiffHand) <img src="https://img.shields.io/github/stars/eanswer/DiffHand?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Diffusion--Policy-lightblue?style=flat-square)](https://diffusion-policy.cs.columbia.edu) [![](https://img.shields.io/badge/real--stanford-diffusion_policy-black?style=flat-square&logo=github)](https://github.com/real-stanford/diffusion_policy) <img src="https://img.shields.io/github/stars/real-stanford/diffusion_policy?style=flat-square&color=yellow">
@@ -1630,6 +1675,7 @@ This curation covers a wide range of robotic manipulation tasks.
 
 <details><summary><b>Learning: Human to Robot - Retargeting/Teleoperation</b></summary>
 
+- [![](https://img.shields.io/badge/Analyzing--Retargeting-lightblue?style=flat-square)](https://star-xcd.github.io/retargeting) [![](https://img.shields.io/badge/Mingrui--Yu-retargeting-black?style=flat-square&logo=github)](https://github.com/Mingrui-Yu/retargeting) <img src="https://img.shields.io/github/stars/Mingrui-Yu/retargeting?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/AnyTeleop-lightblue?style=flat-square)](https://yzqin.github.io/anyteleop) [![](https://img.shields.io/badge/dexsuite-dex--retargeting-black?style=flat-square&logo=github)](https://github.com/dexsuite/dex-retargeting) <img src="https://img.shields.io/github/stars/dexsuite/dex-retargeting?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DexMachina-lightblue?style=flat-square)](https://project-dexmachina.github.io) [![](https://img.shields.io/badge/MandiZhao-dexmachina-black?style=flat-square&logo=github)](https://github.com/MandiZhao/dexmachina) <img src="https://img.shields.io/github/stars/MandiZhao/dexmachina?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Do--as--I--Do-lightblue?style=flat-square)](https://do-as-i-do.com) [![](https://img.shields.io/badge/malik--group-do--as--i--do-black?style=flat-square&logo=github)](https://github.com/malik-group/do-as-i-do) <img src="https://img.shields.io/github/stars/malik-group/do-as-i-do?style=flat-square&color=yellow">
@@ -1651,6 +1697,8 @@ This curation covers a wide range of robotic manipulation tasks.
 
 </details>
 
+[END LEARNING - GENERAL]: #
+
 <details><summary><b>LEARNING - MODELS</b></summary>
 
 <a id="foundation_models"/>
@@ -1660,7 +1708,6 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/Argo--Robot-foundation_models-black?style=flat-square&logo=github)](https://github.com/Argo-Robot/foundation_models) <img src="https://img.shields.io/github/stars/Argo-Robot/foundation_models?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/cheryyunl-awesome--generalist--agents-black?style=flat-square&logo=github)](https://github.com/cheryyunl/awesome-generalist-agents) <img src="https://img.shields.io/github/stars/cheryyunl/awesome-generalist-agents?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Denghaoyuan123-Awesome--RL--VLA-black?style=flat-square&logo=github)](https://github.com/Denghaoyuan123/Awesome-RL-VLA) <img src="https://img.shields.io/github/stars/Denghaoyuan123/Awesome-RL-VLA?style=flat-square&color=yellow">
-- [![](https://img.shields.io/badge/Dld0621-Embodied--AI--Paper--Analysis-black?style=flat-square&logo=github)](https://github.com/Dld0621/Embodied-AI-Paper-Analysis) <img src="https://img.shields.io/github/stars/Dld0621/Embodied-AI-Paper-Analysis?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DravenALG-awesome--vla-black?style=flat-square&logo=github)](https://github.com/DravenALG/awesome-vla) <img src="https://img.shields.io/github/stars/DravenALG/awesome-vla?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/GAI4Manipulation-AwesomeGAIManipulation-black?style=flat-square&logo=github)](https://github.com/GAI4Manipulation/AwesomeGAIManipulation) <img src="https://img.shields.io/github/stars/GAI4Manipulation/AwesomeGAIManipulation?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/GT--RIPL-Awesome--LLM--Robotics-black?style=flat-square&logo=github)](https://github.com/GT-RIPL/Awesome-LLM-Robotics) <img src="https://img.shields.io/github/stars/GT-RIPL/Awesome-LLM-Robotics?style=flat-square&color=yellow">
@@ -1685,6 +1732,7 @@ This curation covers a wide range of robotic manipulation tasks.
 
 </details>
 
+[END MODELS]: #
 
 <details><summary><b>LEARNING - DATASETS</b></summary>
 
@@ -1890,6 +1938,7 @@ This curation covers a wide range of robotic manipulation tasks.
 
 </details>
 
+[END DATASET]: #
 
 <details><summary><b>PLANNING</b></summary>
 
@@ -2014,6 +2063,8 @@ This curation covers a wide range of robotic manipulation tasks.
 
 </details>
 
+</details>
+
 [END PLANNING]: #
 
 
@@ -2081,6 +2132,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/IKEA--Furniture--Assembly--Environment-lightblue?style=flat-square)](https://clvrai.github.io/furniture) [![](https://img.shields.io/badge/clvrai-furniture-black?style=flat-square&logo=github)](https://github.com/clvrai/furniture) <img src="https://img.shields.io/github/stars/clvrai/furniture?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/Skill--Chaining-lightblue?style=flat-square)](https://clvrai.github.io/skill-chaining) [![](https://img.shields.io/badge/clvrai-skill--chaining-black?style=flat-square&logo=github)](https://github.com/clvrai/skill-chaining) <img src="https://img.shields.io/github/stars/clvrai/skill-chaining?style=flat-square&color=yellow">
 - [NVIDIA Robotic Assembly](https://developer.nvidia.com/blog/r2d2-unlocking-robotic-assembly-and-contact-rich-manipulation-with-nvidia-research)
+  - [![](https://img.shields.io/badge/ADEPT-lightblue?style=flat-square)](https://adept-dexterity.github.io) [![](https://img.shields.io/badge/NVlabs-Dex-black?style=flat-square&logo=github)](https://github.com/NVlabs/Dex) <img src="https://img.shields.io/github/stars/NVlabs/Dex?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/AutoMate-lightblue?style=flat-square)](https://developer.nvidia.com/blog/training-sim-to-real-transferable-robotic-assembly-skills-over-diverse-geometries) [![](https://img.shields.io/badge/isaac--sim-IsaacGymEnvs--automate-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacGymEnvs/blob/automate/docs/automate.md) [![](https://img.shields.io/badge/isaac--sim-IsaacLab--AutoMate-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacLab/tree/main/source/isaaclab_tasks/isaaclab_tasks/direct/automate)
   - [![](https://img.shields.io/badge/Factory-lightblue?style=flat-square)](https://research.nvidia.com/publication/2022-05_factory-fast-contact-robotic-assembly) [![](https://img.shields.io/badge/isaac--sim-IsaacGymEnvs--Factory-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacGymEnvs/blob/automate/docs/factory.md) [![](https://img.shields.io/badge/isaac--sim-IsaacLab--Factory-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacLab/tree/main/source/isaaclab_tasks/isaaclab_tasks/direct/factory)
   - [![](https://img.shields.io/badge/FORGE-lightblue?style=flat-square)](https://noseworm.github.io/forge) [![](https://img.shields.io/badge/isaac--sim-IsaacLab--Forge-black?style=flat-square&logo=github)](https://github.com/isaac-sim/IsaacLab/tree/main/source/isaaclab_tasks/isaaclab_tasks/direct/forge)
@@ -2088,6 +2140,8 @@ This curation covers a wide range of robotic manipulation tasks.
   - [![](https://img.shields.io/badge/MatchMaker-lightblue?style=flat-square)](https://wangyian-me.github.io/MatchMaker) [![](https://img.shields.io/badge/Automated--Asset--Generation--for--Robotic--Assembly-darkred?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2503.05887)
   - [![](https://img.shields.io/badge/SRSA-lightblue?style=flat-square)](https://srsa2024.github.io) [![](https://img.shields.io/badge/Skill--Retrieval--and--Adaptation--for--Robotic--Assembly--Tasks-darkred?style=flat-square)](https://openreview.net/forum?id=RInisw1yin)
 - [![](https://img.shields.io/badge/FMB-lightblue?style=flat-square)](https://functional-manipulation-benchmark.github.io) [![](https://img.shields.io/badge/rail--berkeley-fmb-black?style=flat-square&logo=github)](https://github.com/rail-berkeley/fmb) <img src="https://img.shields.io/github/stars/rail-berkeley/fmb?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/FMB--MuJoCo-lightblue?style=flat-square)](https://joonhyung-lee.github.io/fmb-mujoco) [![](https://img.shields.io/badge/joonhyung--lee-fmb--mujoco-black?style=flat-square&logo=github)](https://github.com/joonhyung-lee/fmb-mujoco) <img src="https://img.shields.io/github/stars/joonhyung-lee/fmb-mujoco?style=flat-square&color=yellow">
+  - [![](https://img.shields.io/badge/johnMinelli-fmb--isaaclab-black?style=flat-square&logo=github)](https://github.com/johnMinelli/fmb-isaaclab) <img src="https://img.shields.io/github/stars/johnMinelli/fmb-isaaclab?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Residual--Assembly-lightblue?style=flat-square)](https://residual-assembly.github.io) [![](https://img.shields.io/badge/ankile-robust--rearrangement-black?style=flat-square&logo=github)](https://github.com/ankile/robust-rearrangement) <img src="https://img.shields.io/github/stars/ankile/robust-rearrangement?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/swri--robotics-ConnTact-black?style=flat-square&logo=github)](https://github.com/swri-robotics/ConnTact) <img src="https://img.shields.io/github/stars/swri-robotics/ConnTact?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/TRANSIC-lightblue?style=flat-square)](https://transic-robot.github.io) [![](https://img.shields.io/badge/transic--robot-transic--envs-black?style=flat-square&logo=github)](https://github.com/transic-robot/transic-envs) <img src="https://img.shields.io/github/stars/transic-robot/transic-envs?style=flat-square&color=yellow"> [![](https://img.shields.io/badge/transic--robot-transic-black?style=flat-square&logo=github)](https://github.com/transic-robot/transic) <img src="https://img.shields.io/github/stars/transic-robot/transic?style=flat-square&color=yellow">
@@ -2101,6 +2155,8 @@ This curation covers a wide range of robotic manipulation tasks.
 </details>
 
 </details>
+
+[END OBJECT ASSEMBLING]: #
 
 <details><summary><b>OBJECT BIN PACKING</b></summary>
 
@@ -2135,8 +2191,10 @@ This curation covers a wide range of robotic manipulation tasks.
 
 - [![](https://img.shields.io/badge/arc--l-pmbs-black?style=flat-square&logo=github)](https://github.com/arc-l/pmbs) <img src="https://img.shields.io/github/stars/arc-l/pmbs?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/aykutonol-cito-black?style=flat-square&logo=github)](https://github.com/aykutonol/cito) <img src="https://img.shields.io/github/stars/aykutonol/cito?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/Director--of--G-PushControl-black?style=flat-square&logo=github)](https://github.com/Director-of-G/PushControl) <img src="https://img.shields.io/github/stars/Director-of-G/PushControl?style=flat-square&color=yellow"> [Push-in-clutter](https://director-of-g.github.io/push_in_clutter)
 - [![](https://img.shields.io/badge/DAIRLab-dairlib--sampling_c3-black?style=flat-square&logo=github)](https://github.com/DAIRLab/dairlib/tree/main/examples/sampling_c3) <img src="https://img.shields.io/github/stars/DAIRLab/dairlib?style=flat-square&color=yellow">
   - [![](https://img.shields.io/badge/DAIRLab-dairlib--push--anything-black?style=flat-square&logo=github)](https://github.com/DAIRLab/dairlib/tree/main/examples/sampling_c3/anything) <img src="https://img.shields.io/github/stars/DAIRLab/dairlib?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/jsll--MuJoCo--simulating--prehensile--pushing-black?style=flat-square&logo=github)](https://github.com/jsll/MuJoCo-simulating-prehensile-pushing) <img src="https://img.shields.io/github/stars/jsll/MuJoCo-simulating-prehensile-pushing?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Kamalnl92-Self--Supervised--Learning--for--pushing--and--grasping-black?style=flat-square&logo=github)](https://github.com/Kamalnl92/Self-Supervised-Learning-for-pushing-and-grasping) <img src="https://img.shields.io/github/stars/Kamalnl92/Self-Supervised-Learning-for-pushing-and-grasping?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/PaG-lightblue?style=flat-square)](https://haozhang990127.github.io/PaG) [![](https://img.shields.io/badge/Reinforcement--Learning--Based--Pushing--and--Grasping--Objects--from--Ungraspable--Poses-darkred?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2302.13328)
 - [![](https://img.shields.io/badge/phuongboi-pushing--and--grasping--with--reinforcement--learning-black?style=flat-square&logo=github)](https://github.com/phuongboi/pushing-and-grasping-with-reinforcement-learning) <img src="https://img.shields.io/github/stars/phuongboi/pushing-and-grasping-with-reinforcement-learning?style=flat-square&color=yellow">
@@ -2145,6 +2203,8 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/VPG-lightblue?style=flat-square)](https://vpg.cs.princeton.edu) [![](https://img.shields.io/badge/andyzeng-visual--pushing--grasping-black?style=flat-square&logo=github)](https://github.com/andyzeng/visual-pushing-grasping) <img src="https://img.shields.io/github/stars/andyzeng/visual-pushing-grasping?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/wisdomagboh-multi--object--grasping-black?style=flat-square&logo=github)](https://github.com/wisdomagboh/multi-object-grasping) <img src="https://img.shields.io/github/stars/wisdomagboh/multi-object-grasping?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/xukechun-Efficient--goal--oriented--push--grasping--synergy-black?style=flat-square&logo=github)](https://github.com/xukechun/Efficient_goal-oriented_push-grasping_synergy) <img src="https://img.shields.io/github/stars/xukechun/Efficient_goal-oriented_push-grasping_synergy?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/XianyiCheng-CMGMP-black?style=flat-square&logo=github)](https://github.com/XianyiCheng/CMGMP) <img src="https://img.shields.io/github/stars/XianyiCheng/CMGMP?style=flat-square&color=yellow"> [![](https://img.shields.io/badge/Demo-red?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=JuLlliG3vGc) [![](https://img.shields.io/badge/Talk-red?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=-xlFyYVJMzg)
+  - [![](https://img.shields.io/badge/XianyiCheng-Dexterous--Manipulation--Planning--2D-black?style=flat-square&logo=github)](https://github.com/XianyiCheng/Dexterous-Manipulation-Planning-2D) <img src="https://img.shields.io/github/stars/XianyiCheng/Dexterous-Manipulation-Planning-2D?style=flat-square&color=yellow"> [![](https://img.shields.io/badge/Demo-red?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=2yYYLN3JAbs)
 </details>
 
 <details><summary><b>OBJECT THROWING</b></summary>
@@ -2369,6 +2429,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/Director--of--G-in_hand_manipulation_2-black?style=flat-square&logo=github)](https://github.com/Director-of-G/in_hand_manipulation_2) <img src="https://img.shields.io/github/stars/Director-of-G/in_hand_manipulation_2?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/IDTO-lightblue?style=flat-square)](https://idto.github.io) [![](https://img.shields.io/badge/ToyotaResearchInstitute-idto-black?style=flat-square&logo=github)](https://github.com/ToyotaResearchInstitute/idto) <img src="https://img.shields.io/github/stars/ToyotaResearchInstitute/idto?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/IMPACT-lightblue?style=flat-square)](https://jonaspflaume.github.io/impact_info) [![](https://img.shields.io/badge/JonasPflaume-IMPACT-black?style=flat-square&logo=github)](https://github.com/JonasPflaume/IMPACT) <img src="https://img.shields.io/github/stars/JonasPflaume/IMPACT?style=flat-square&color=yellow">
+- [![](https://img.shields.io/badge/Quasistatic--Contact--SLS-lightblue?style=flat-square)](https://arxiv.org/abs/2602.09368) [![](https://img.shields.io/badge/trustworthyrobotics-quasistatic--contact--SLS-black?style=flat-square&logo=github)](https://github.com/trustworthyrobotics/quasistatic-contact-SLS/tree/main/examples/planning_through_contact) <img src="https://img.shields.io/github/stars/trustworthyrobotics/quasistatic-contact-SLS?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/RGMC--XL--team-ingrasp_manipulation-black?style=flat-square&logo=github)](https://github.com/RGMC-XL-team/ingrasp_manipulation) <img src="https://img.shields.io/github/stars/RGMC-XL-team/ingrasp_manipulation?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/robot--learning-in_hand_manipulation-black?style=flat-square&logo=bitbucket)](https://bitbucket.org/robot-learning/in_hand_manipulation)
 - [![](https://img.shields.io/badge/robot--learning-relaxed_rigidity_in_grasp-black?style=flat-square&logo=bitbucket)](https://bitbucket.org/robot-learning/relaxed_rigidity_in_grasp) [![](https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube&logoColor=white)](https://robot-learning.cs.utah.edu/project/in_hand_manipulation)
@@ -2381,6 +2442,7 @@ This curation covers a wide range of robotic manipulation tasks.
 <details><summary><b>TRAINING-FREE GRASP</b></summary>
 <a id="train_free_grasp"/>
 
+- [![](https://img.shields.io/badge/CoorGrasp-lightblue?style=flat-square)](https://ada-grasp-ctrl.github.io) [![](https://img.shields.io/badge/ada--grasp--ctrl-ada--grasp--ctrl-black?style=flat-square&logo=github)](https://github.com/ada-grasp-ctrl/ada-grasp-ctrl) <img src="https://img.shields.io/github/stars/ada-grasp-ctrl/ada-grasp-ctrl?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DexGraspSyn-lightblue?style=flat-square)](https://v-wewei.github.io/sr_dexgrasp) [![](https://img.shields.io/badge/DexGraspOpt-DexGraspSyn-black?style=flat-square&logo=github)](https://github.com/DexGraspOpt/DexGraspSyn) <img src="https://img.shields.io/github/stars/DexGraspOpt/DexGraspSyn?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/DiPGrasp-lightblue?style=flat-square)](https://dipgrasp.robotflow.ai) [![](https://img.shields.io/badge/robotflow--initiative-dipgrasp-black?style=flat-square&logo=github)](https://github.com/robotflow-initiative/dipgrasp) <img src="https://img.shields.io/github/stars/robotflow-initiative/dipgrasp?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/Diverse--and--Stable--Grasp-lightblue?style=flat-square)](https://sites.google.com/view/ral2021-grasp) [![](https://img.shields.io/badge/tengyu--liu-diverse--and--stable--grasp-black?style=flat-square&logo=github)](https://github.com/tengyu-liu/diverse-and-stable-grasp) <img src="https://img.shields.io/github/stars/tengyu-liu/diverse-and-stable-grasp?style=flat-square&color=yellow">
@@ -2389,10 +2451,6 @@ This curation covers a wide range of robotic manipulation tasks.
 - [![](https://img.shields.io/badge/TaskDexGrasp-lightblue?style=flat-square)](https://pku-epic.github.io/TaskDexGrasp) [![](https://img.shields.io/badge/JYChen18-TaskDexGrasp-black?style=flat-square&logo=github)](https://github.com/JYChen18/TaskDexGrasp) <img src="https://img.shields.io/github/stars/JYChen18/TaskDexGrasp?style=flat-square&color=yellow">
 - [![](https://img.shields.io/badge/zhaohengyin-lightning--grasp-black?style=flat-square&logo=github)](https://github.com/zhaohengyin/lightning-grasp) <img src="https://img.shields.io/github/stars/zhaohengyin/lightning-grasp?style=flat-square&color=yellow">
 </details>
-
-</details>
-
-[END CONTROL]: #
 
 </details>
 
@@ -2406,7 +2464,9 @@ This curation covers a wide range of robotic manipulation tasks.
 <b>Courses/Tutorials</b>
 <a id="video_tutorials"/>
 - [Advanced Robotics, Fall 2019, Prof. Pieter Abbeel, UC Berkeley](https://people.eecs.berkeley.edu/~pabbeel/cs287-fa19)
-- [Control Bootcamp, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m)
+- [Engineering Math: Differential Equations and Dynamical Systems, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNTYaOnVI3QpH7jgULnAmvPA)
+  - [Control Bootcamp, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNR20Mz-VpzgfQs5zrYi085m)
+  - [Optimization: A Bootcamp for Machine Learning, Inverse Problems, and Control, Prof. Steve Brunton](https://www.youtube.com/playlist?list=PLMrJAkhIeNNS3UT10txhV70ZwIeIjkMQp)
 - [MATLAB Tech Talks](https://www.mathworks.com/videos/tech-talks.html)
 - [Robot Learning: From Fundamentals to Foundation Models, Oier Mees, ETH](https://cvg.ethz.ch/lectures/Robot-Learning) - [Video](https://www.youtube.com/watch?v=qvTP6T5oq1w) - [Github](https://github.com/mees-robot-learning-course/ethz-course-2026)
 - [Robotic Manipulation, Fall 2023, Prof. Russ Tedrake, MIT](https://www.youtube.com/watch?v=v04rn86Dehg&list=PLkx8KyIQkMfWr191lqbN8WfV08j-ui8WX) - [Final Projects](https://www.youtube.com/playlist?list=PLkx8KyIQkMfXgWkN-4ary4u4E2-vMOIz9) - [Further](https://www.youtube.com/@underactuated5171/playlists) - [Website](https://manipulation.csail.mit.edu)
