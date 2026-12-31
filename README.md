@@ -30,6 +30,7 @@ This curation covers a wide range of robotic manipulation tasks.
 - [ROS-Industrial](https://rosindustrial.org) · [Docs](https://industrial-training-master.readthedocs.io)
 
 ### Books/Tutorials - ML-based
+- [BotsTest AI Lab](https://ai.botstest.com/) · Interactive browser MuJoCo 4.2.0 WASM & Rapier3D workbench (74 Menagerie robots, 3-tier manipulation tasks & control labs)
 - [Learn-Robotics AI](https://learnrobotics.ai)
 - [Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI, Harvard CS249r](https://mlsysbook.ai) · [Github](https://github.com/harvard-edge/cs249r_book)
 - [Open Source Robotics](https://robotics.growbotics.ai/use-cases/educational-robotics)
